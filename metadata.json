@@ -1,0 +1,6 @@
+{
+  "name": "ORBITAL — Native Android 2D Spaceflight Simulator",
+  "description": "Native Android 2D spaceflight simulator built in C++20, Kotlin, Android NDK, JNI, CMake, OpenGL ES 3.0, Vulkan probe, and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
